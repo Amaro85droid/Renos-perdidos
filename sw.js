@@ -1,7 +1,7 @@
-// Renos perdidos v2.0.1: funcionamiento sin conexión.
+// Renos perdidos v2.0.3: funcionamiento sin conexión.
 // Al publicar una versión nueva del juego, sube el número de CACHE
 // (p. ej. renos-perdidos-v2.1) para que los móviles descarguen la nueva.
-const CACHE = 'renos-perdidos-v2.0.1';
+const CACHE = 'renos-perdidos-v2.0.3';
 const FILES = ['./', 'index.html', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/icon-maskable-512.png'];
